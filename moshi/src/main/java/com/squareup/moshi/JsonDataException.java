@@ -17,6 +17,9 @@ package com.squareup.moshi;
 
 /** Thrown when a JSON document doesn't match the expected format. */
 public final class JsonDataException extends RuntimeException {
+  public JsonDataException() {
+  }
+
   public JsonDataException(String message) {
     super(message);
   }
