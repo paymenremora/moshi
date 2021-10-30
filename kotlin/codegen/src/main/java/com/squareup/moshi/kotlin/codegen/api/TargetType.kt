@@ -20,7 +20,8 @@ import com.squareup.kotlinpoet.TypeName
 import com.squareup.kotlinpoet.TypeVariableName
 
 /** A user type that should be decoded and encoded by generated code. */
-internal data class TargetType(
+@InternalMoshiCodegenApi
+public data class TargetType(
   val typeName: TypeName,
   val constructor: TargetConstructor,
   val properties: Map<String, TargetProperty>,
